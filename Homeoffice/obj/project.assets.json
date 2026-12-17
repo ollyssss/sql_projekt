@@ -1,7 +1,7 @@
 {
   "version": 4,
   "targets": {
-    "net8.0": {
+    "net8.0-windows": {
       "ClosedXML/0.105.1": {
         "type": "package",
         "dependencies": {
@@ -238,7 +238,7 @@
         }
       }
     },
-    "net8.0/win-x64": {
+    "net8.0-windows/win-x64": {
       "ClosedXML/0.105.1": {
         "type": "package",
         "dependencies": {
@@ -564,7 +564,7 @@
     }
   },
   "projectFileDependencyGroups": {
-    "net8.0": [
+    "net8.0-windows": [
       "ClosedXML >= 0.105.1",
       "SourceGear.sqlite3 >= 3.55.0",
       "System.Data.SQLite >= 2.0.2"
@@ -586,15 +586,15 @@
         "/home/codespace/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
-        "net8.0"
+        "net8.0-windows"
       ],
       "sources": {
-        "https://api.nuget.org/v3/index.json": {}
+        "/home/codespace/.nuget/packages": {}
       },
       "frameworks": {
-        "net8.0": {
-          "framework": "net8.0",
-          "targetAlias": "net8.0",
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
+          "targetAlias": "net8.0-windows",
           "projectReferences": {}
         }
       },
@@ -604,16 +604,16 @@
         ]
       },
       "restoreAuditProperties": {
-        "enableAudit": "true",
+        "enableAudit": "false",
         "auditLevel": "low",
         "auditMode": "direct"
       },
       "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
-      "net8.0": {
-        "framework": "net8.0",
-        "targetAlias": "net8.0",
+      "net8.0-windows": {
+        "framework": "net8.0-windows7.0",
+        "targetAlias": "net8.0-windows",
         "dependencies": {
           "ClosedXML": {
             "target": "Package",
@@ -645,19 +645,11 @@
             "version": "[8.0.33, 8.0.33]"
           },
           {
-            "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
-            "version": "[8.0.33, 8.0.33]"
-          },
-          {
             "name": "Microsoft.NETCore.App.Host.win-x64",
             "version": "[8.0.33, 8.0.33]"
           },
           {
             "name": "Microsoft.NETCore.App.Ref",
-            "version": "[8.0.33, 8.0.33]"
-          },
-          {
-            "name": "Microsoft.NETCore.App.Runtime.win-x64",
             "version": "[8.0.33, 8.0.33]"
           }
         ],

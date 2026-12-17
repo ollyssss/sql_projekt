@@ -1,0 +1,34 @@
+{
+  "profiles": {
+    "Homeoffice /show": {
+      "commandName": "Project",
+      "commandLineArgs": "/show",
+      "workingDirectory": "$(ProjectDir)"
+    },
+    "Homeoffice /imp": {
+      "commandName": "Project",
+      "commandLineArgs": "/imp",
+      "workingDirectory": "$(ProjectDir)"
+    },
+    "Homeoffice /count": {
+      "commandName": "Project",
+      "commandLineArgs": "/count",
+      "workingDirectory": "$(ProjectDir)"
+    },
+    "Homeoffice /max": {
+      "commandName": "Project",
+      "commandLineArgs": "/max",
+      "workingDirectory": "$(ProjectDir)"
+    },
+    "Homeoffice /time": {
+      "commandName": "Project",
+      "commandLineArgs": "/time",
+      "workingDirectory": "$(ProjectDir)"
+    },
+    "Homeoffice /n": {
+      "commandName": "Project",
+      "commandLineArgs": "/n",
+      "workingDirectory": "$(ProjectDir)"
+    }
+  }
+}

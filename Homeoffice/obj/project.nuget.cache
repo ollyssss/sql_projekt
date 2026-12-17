@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "ZpCPo/dfd1M=",
+  "dgSpecHash": "SOxXqChOMPw=",
   "success": true,
   "projectFilePath": "/workspaces/sql_projekt/Homeoffice/Homeoffice.csproj",
   "expectedPackageFiles": [
@@ -15,9 +15,7 @@
     "/home/codespace/.nuget/packages/system.data.sqlite/2.0.2/system.data.sqlite.2.0.2.nupkg.sha512",
     "/home/codespace/.nuget/packages/system.io.packaging/8.0.1/system.io.packaging.8.0.1.nupkg.sha512",
     "/home/codespace/.nuget/packages/microsoft.netcore.app.ref/8.0.33/microsoft.netcore.app.ref.8.0.33.nupkg.sha512",
-    "/home/codespace/.nuget/packages/microsoft.netcore.app.runtime.win-x64/8.0.33/microsoft.netcore.app.runtime.win-x64.8.0.33.nupkg.sha512",
     "/home/codespace/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.33/microsoft.aspnetcore.app.ref.8.0.33.nupkg.sha512",
-    "/home/codespace/.nuget/packages/microsoft.aspnetcore.app.runtime.win-x64/8.0.33/microsoft.aspnetcore.app.runtime.win-x64.8.0.33.nupkg.sha512",
     "/home/codespace/.nuget/packages/microsoft.netcore.app.host.win-x64/8.0.33/microsoft.netcore.app.host.win-x64.8.0.33.nupkg.sha512"
   ],
   "logs": []
