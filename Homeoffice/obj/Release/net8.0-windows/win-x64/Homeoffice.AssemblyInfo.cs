@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("homeoffice")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+24f781e99f779429331f106e08c6f80d1a792a2f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7b1aa50e80a088bd28f4afa11b3d97c9ecacc075")]
 [assembly: System.Reflection.AssemblyProductAttribute("homeoffice")]
 [assembly: System.Reflection.AssemblyTitleAttribute("homeoffice")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -30,7 +30,13 @@ dotnet run --no-launch-profile -- /max
 dotnet run --no-launch-profile -- /time
 ```
 
-Die Excel-Dateien müssen im aktuellen Terminalordner liegen und nach dem Muster `homeoffice_nachname_vorname_nummer.xlsx` benannt sein. Dort liegt auch die Datenbank `homeoffice.db`. Sie wird beim ersten Zugriff angelegt und bei weiteren Importen ergänzt.
+## Excel-Import
+
+`/imp` liest alle Dateien mit der Endung `.xlsx` oder `.xlsm` im aktuellen Arbeitsordner. Der Dateiname ist frei wählbar, zum Beispiel `Homeoffice-Stundenzettel-Muster.xlsx` oder `September 2024.xlsx`. Temporäre Excel-Dateien mit dem Präfix `~$` werden ignoriert. Alte `.xls`-Dateien zuerst als `.xlsx` speichern.
+
+Das erste Tabellenblatt muss dem Muster entsprechen. Nachname und Vorname stehen in B3 und B4. Ab Zeile 7 enthalten die Spalten A bis E Datum, Tätigkeit, Arbeitszeit, Dauer und Vorgesetzten.
+
+Im Arbeitsordner liegt auch die Datenbank `homeoffice.db`. Sie wird beim ersten Zugriff angelegt und bei weiteren Importen ergänzt.
 
 Mit der mitgelieferten Beispieldatei werden beim ersten Import sechs Einträge gespeichert und eine Dublette übersprungen. Beim zweiten Import kommen null Einträge hinzu. Der längste Eintrag dauert 5:00 Stunden am 02.09.2024. Die Gesamtzeit für Max Mustermann beträgt 18:45 Stunden.
 

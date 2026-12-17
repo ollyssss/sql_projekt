@@ -2,13 +2,18 @@ using System;
 using System.Data.SQLite;
 using System.Globalization;
 using System.IO;
+using System.Linq;
 using ClosedXML.Excel;
 
 static class ExcelImport
 {
     public static void Importieren(SQLiteConnection connection)
     {
-        string[] dateien = Directory.GetFiles(Directory.GetCurrentDirectory(), "homeoffice_*_*_*.xlsx");
+        string[] dateien = Directory.GetFiles(Directory.GetCurrentDirectory())
+            .Where(datei => !Path.GetFileName(datei).StartsWith("~$", StringComparison.Ordinal))
+            .Where(datei => datei.EndsWith(".xlsx", StringComparison.OrdinalIgnoreCase) ||
+                            datei.EndsWith(".xlsm", StringComparison.OrdinalIgnoreCase))
+            .ToArray();
         int neu = 0;
         int doppelt = 0;
 
